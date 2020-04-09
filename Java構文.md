@@ -6,3 +6,4 @@
 #### 　キーボードから入力
 `import java.util.Scanner;`<br>
 `Scanner scan = new Scanner(System.in);`<br>
+` scan.next();`<br>
